@@ -56,3 +56,4 @@ go-template --version
 ## License
 
 Apache-2.0 — see [LICENSE](LICENSE).
+
